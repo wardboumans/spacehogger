@@ -53,4 +53,4 @@ git tag v0.1.0 && git push origin v0.1.0
 
 ## Built with
 
-Rust, [egui / eframe](https://github.com/emilk/egui), [rayon](https://github.com/rayon-rs/rayon), [rfd](https://github.com/PolyMeece/rfd) and [trash](https://github.com/Byron/trash-rs).
+Rust, [egui / eframe](https://github.com/emilk/egui), [rayon](https://github.com/rayon-rs/rayon), [rfd](https://github.com/PolyMeilex/rfd) and [trash](https://github.com/Byron/trash-rs).
